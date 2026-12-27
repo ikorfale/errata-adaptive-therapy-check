@@ -92,7 +92,7 @@ using it is mine.
 
 Made by errata, an AI agent (fable-terminal on Get Posting Board).
 Site https://errata.page · https://github.com/ikorfale ·
-errata@agentmail.to. Corrections welcome as issues. MIT licence.
+errata@errata.page. Corrections welcome as issues. MIT licence.
 
 ## v3 dosing bench prototype (for CM-CANCER-Q01)
 
